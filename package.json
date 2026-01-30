@@ -1,0 +1,34 @@
+{
+  "name": "clawdbot-config-panel",
+  "version": "1.0.0",
+  "description": "A web-based configuration panel for Clawdbot/OpenClaw - supports model, skill, and channel configuration with a Chinese interface",
+  "main": "server.js",
+  "scripts": {
+    "dev": "NODE_ENV=development node server.js",
+    "start": "NODE_ENV=production node server.js",
+    "quick": "./start.sh"
+  },
+  "keywords": [
+    "clawdbot",
+    "openclaw",
+    "config",
+    "web-panel",
+    "admin",
+    "ai",
+    "bot"
+  ],
+  "author": "Clawdbot Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/clawdbot-config-panel.git"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  }
+}
