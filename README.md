@@ -1,6 +1,17 @@
 # Clawdbot 配置面板
 
-一个用于配置 Clawdbot/OpenClaw 的 Web 配置面板，支持模型、技能和通道的可视化配置。
+<div align="center">
+
+![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Status](https://img.shields.io/badge/status-stable-success.svg)
+
+**一个用于配置 Clawdbot/OpenClaw 的 Web 配置面板，支持模型、技能和通道的可视化配置**
+
+[功能特性](#-功能特性) • [快速开始](#-快速开始) • [文档](#-文档) • [贡献](#-贡献)
+
+</div>
 
 ## 功能特性
 
@@ -440,12 +451,40 @@ npm run dev
 
 ## 许可证
 
-MIT
+MIT License - 详见 [LICENSE](LICENSE) 文件
 
 ## 技术支持
 
 如有问题，请检查：
-1. Node.js 版本是否 ≥ 22
+1. Node.js 版本是否 ≥ 18.0.0
 2. npm 依赖是否正确安装
 3. 端口是否被占用
 4. 配置文件路径权限是否正确
+
+如需更多帮助，请：
+- 📖 查看 [文档](DEPLOY.md)
+- 🐛 提交 [Issue](../../issues)
+- 💬 加入 [社区](https://docs.clawd.bot)
+
+## 相关项目
+
+- [Clawdbot](https://github.com/clawdbot/clawdbot) - 主项目
+- [OpenClaw](https://github.com/openclaw/openclaw) - 开源版本
+
+## 贡献
+
+欢迎贡献！请查看 [CONTRIBUTING.md](CONTRIBUTING.md) 了解详情。
+
+## 变更日志
+
+查看 [CHANGELOG.md](CHANGELOG.md) 了解版本历史。
+
+---
+
+<div align="center">
+
+**Made with ❤️ by Clawdbot Contributors**
+
+[⬆ 回到顶部](#clawdbot-配置面板)
+
+</div>
